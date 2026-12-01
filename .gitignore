@@ -1,0 +1,8 @@
+dist
+assets
+node_modules
+.env
+.env.local
+
+.env*.local
+tests/node_modules
