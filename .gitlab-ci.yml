@@ -8,6 +8,9 @@ pages:
   script:
     - npm ci
     - npm run build
+    # Le dossier public/ du dépôt (images) est déjà copié par Vite dans dist/ :
+    # on le supprime avant de mettre le site construit à sa place.
+    - rm -rf public
     - mv dist public
   artifacts:
     paths:
